@@ -1,5 +1,13 @@
 # Welcome to the OpenTX-Hydraulic-immitation wiki!
 
+### How to install?
+1. download the hydr.lua
+2. turn your OpenTX radio on and connect it to your PC
+3. select "USB Memory (SD)" on your radio
+4. copy the hydr.lua to "yourRadioDirectory(G:)\SCRIPTS\MIXES"
+5. have fun using it
+
+
 ### How to use?
 1. press the Model Button on your remote
 2. navigate to the Custom Scripts tab
@@ -7,13 +15,6 @@
 4. set at least one Input and check the corresponding output on the right site of the screen (Hyd1 - Hyd4)
 5. navigate to the Mix tab
 6. edit the channel mix and set the Hyd1 as channel source
-
-### How to install?
-1. download the hydr.lua
-2. turn your OpenTX radio on and connect it to your PC
-3. select "USB Memory (SD)" on your radio
-4. copy the hydr.lua to "yourRadioDirectory(G:)\SCRIPTS\MIXES"
-5. have fun using it
 
 
 ### What is this script for?
