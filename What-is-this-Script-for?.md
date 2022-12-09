@@ -1,1 +1,0 @@
-It is used to immitate Hydralics with an Servo motor on opentx
